@@ -1,6 +1,6 @@
 [versions]
 #core
-agp = "9.5.2"
+agp = "9.5.3"
 kotlin = "2.4.20"
 appcompat = "1.8.0"
 coreKtx = "1.19.1"
@@ -20,7 +20,7 @@ stabilityAnalizer = "0.15.0"
 #retrofit
 retrofit = "3.0.0"
 moshi = "1.15.2"
-ksp = "2.3.12"
+ksp = "2.3.14"
 #gsm
 gmsLocation = "21.4.0"
 googleServices = "4.6.0"
@@ -39,7 +39,7 @@ firebaseCrashlytics = "3.0.8"
 #testing
 mockitoKotlin = "6.4.0"
 hamcrest = "3.0"
-mockito = "5.24.0"
+mockito = "5.25.0"
 mockwebserver = "5.5.1"
 kotlinxCoroutinesTest = "1.11.0"
 coreTesting = "2.2.0"
